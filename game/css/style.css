@@ -1,0 +1,56 @@
+/* Lumen Harvest — page chrome. The game itself is drawn on canvas; this
+   file only centers the stage on a dark page and styles the hint line. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #050514;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(255, 209, 102, 0.12), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  cursor: crosshair;
+  background: #0b1026;
+}
+
+#hint {
+  margin: 10px 0 0;
+  text-align: center;
+  color: #8d88b3;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+#selftest {
+  margin-top: 10px;
+  padding: 12px 16px;
+  background: #101736;
+  color: #7cfc98;
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre;
+  border-radius: 8px;
+}
